@@ -1,0 +1,18 @@
+{
+  "name": "examen-ad-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API REST distribuida para gestion de paises",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "joi": "^17.13.3",
+    "knex": "^3.1.0",
+    "mysql2": "^3.14.0",
+    "objection": "^3.1.5"
+  }
+}

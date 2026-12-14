@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo distribuido de países</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><h1>Catálogo de países</h1><p>Agencia de viajes · Sistema distribuido</p></header>
+  <main>
+    <section class="status"><span id="estado">Comprobando conexión...</span><button id="recargar">Actualizar</button></section>
+    <section class="panel">
+      <h2 id="titulo-form">Registrar país</h2>
+      <form id="form-pais">
+        <input type="hidden" id="id">
+        <label>Nombre<input id="nombre" required minlength="2" maxlength="120"></label>
+        <label>Código (3 letras)<input id="codigo" required minlength="3" maxlength="3"></label>
+        <label>Capital<input id="capital" required></label>
+        <label>Continente<input id="continente" required></label>
+        <div class="acciones"><button type="submit">Guardar país</button><button type="button" class="secundario" id="cancelar">Cancelar edición</button></div>
+      </form>
+      <p id="mensaje" role="status"></p>
+    </section>
+    <section class="panel">
+      <h2>Países registrados</h2>
+      <div class="tabla-wrap"><table><thead><tr><th>País</th><th>Código</th><th>Capital</th><th>Continente</th><th>Acciones</th></tr></thead><tbody id="lista"></tbody></table></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
